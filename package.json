@@ -1,0 +1,14 @@
+{
+  "name": "task-manager-backend",
+  "version": "1.0.0",
+  "description": "Simple task manager backend",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Gowthami",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
